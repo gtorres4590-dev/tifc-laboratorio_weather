@@ -1,0 +1,28 @@
+body{
+    background-image: url('https://sandiario.com/cdn/shop/articles/blog-ropa-templado-0_4fd33db4-b7f5-4f1c-9a88-dee6e8abba46.webp?v=1761881454&width=940');
+    position: relative;
+    z-index: 1;
+    display: flex;
+    font-family: "Arial";
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+
+}
+div {
+  width: 350px;
+  font-size: x-large;
+}
+button {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+    background-color: transparent;
+    color: rgb(10, 131, 91);
+    text-align: center;
+    margin: 0;
+}
